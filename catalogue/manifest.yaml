@@ -78,7 +78,7 @@ spec:
     port: 8080 #service port
     targetPort: 8080 #containerport
 ---
-apiVersion: v1
+apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: catalogue
