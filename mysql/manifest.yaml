@@ -36,8 +36,8 @@ spec:
     tier: db
   ports:
   - protocol: TCP
-    port: 3306 vice port
-    targetPort: 27017 #containerport
+    port: 3306 #service port
+    targetPort: 3306 #containerport
 ---
 apiVersion: apps/v1
 kind: StatefulSet
